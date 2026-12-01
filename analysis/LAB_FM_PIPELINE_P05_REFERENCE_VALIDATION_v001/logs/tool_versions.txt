@@ -1,0 +1,7 @@
+blastp: 2.16.0+
+ Package: blast 2.16.0, build May  4 2025 03:42:51
+# hmmscan :: search sequence(s) against a profile database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+Python 3.13.13

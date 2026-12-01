@@ -1,0 +1,3 @@
+PASS 151 panel memberships 121 unique sequences 246 Pfam hits 151 BLAST self hits
+FAMILY_DETECTION_READINESS Counter({'CONDITIONAL': 27, 'READY': 1})
+SPECIFIC_FUNCTION_READINESS Counter({'CONDITIONAL': 27, 'BLOCKED': 1})

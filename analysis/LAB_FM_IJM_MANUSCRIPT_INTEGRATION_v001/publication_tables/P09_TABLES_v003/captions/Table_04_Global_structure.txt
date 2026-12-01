@@ -1,0 +1,1 @@
+Table 4. Global structural comparisons. TM-scores are normalized separately by the lengths of proteins A and B. Structural similarity does not establish identical catalytic function.

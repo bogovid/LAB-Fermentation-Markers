@@ -1,0 +1,27 @@
+{
+  "title": "Beyond Binary Gene Detection: Integrative Sequence, Phylogenetic and Structural Assessment of Fermentation Markers in Lactic Acid Bacteria and Comparative Taxa",
+  "upload_type": "dataset",
+  "description": "Research data and computational workflows for an evidence-stratified assessment of 28 fermentation-associated markers across 507 bacterial genome assemblies, including 411 Lactiplantibacillus plantarum assemblies. The study integrates annotation assessment, reference calibration, proteome-wide searches, targeted genomic validation, phylogenetic reconstruction and structural comparisons. Family-level evidence does not establish experimentally confirmed biochemical activity. Independent end-to-end execution in a clean external environment has not been validated. Original scientific outputs are licensed under CC BY 4.0; original project software is licensed under MIT. Third-party materials retain their respective source terms. See LICENSING.md for attribution and scope.",
+  "creators": [
+    {
+      "name": "Živković, Bogovid",
+      "affiliation": "Independent Researcher, Kruševac, Serbia"
+    }
+  ],
+  "keywords": [
+    "Lactic acid bacteria",
+    "Comparative genomics",
+    "Functional annotation",
+    "Fermentation metabolism",
+    "Protein structure"
+  ],
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/bogovid/LAB-Fermentation-Markers",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

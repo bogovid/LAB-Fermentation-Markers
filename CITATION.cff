@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research dataset and associated software."
+type: dataset
+title: "Beyond Binary Gene Detection: Integrative Sequence, Phylogenetic and Structural Assessment of Fermentation Markers in Lactic Acid Bacteria and Comparative Taxa"
+authors:
+  - family-names: "Živković"
+    given-names: "Bogovid"
+    affiliation: "Independent Researcher, Kruševac, Serbia"
+version: "1.0.0"
+doi: "10.5281/zenodo.24649606"
+repository-code: "https://github.com/bogovid/LAB-Fermentation-Markers"

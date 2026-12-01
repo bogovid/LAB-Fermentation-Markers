@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "P05": {
+    "status": "interface_only",
+    "purpose": ["marker-specific reference qualification", "family classification", "catalytic residue mapping"],
+    "inputs": ["P01/sequence_locus_map.tsv", "P02/reference_blast.tsv", "P02/pfam_hits.tsv", "versioned marker-specific rules and reference manifest"],
+    "outputs": {
+      "family_calls.tsv": ["Protein_ID", "proposed_family", "rule_id", "sequence_evidence", "domain_evidence", "reference_evidence", "conflicts", "state"],
+      "catalytic_correspondence.tsv": ["Protein_ID", "reference_id", "reference_residue", "candidate_position", "candidate_residue", "alignment_support"]
+    }
+  },
+  "P06": {
+    "status": "interface_only",
+    "purpose": ["independent complete proteome search", "targeted TBLASTN for original nondetections", "genome-context and CDS review"],
+    "inputs": ["P01/negative_genomes.tsv", "P04/validation_priorities.tsv", "proteome and assembly manifests", "qualified query IDs"],
+    "outputs": {
+      "search_evidence.tsv": ["Genome_ID", "Protein_ID", "subject_id", "method", "coordinates", "identity", "coverage", "evalue", "search_state", "provenance"],
+      "nondetection_review.tsv": ["Genome_ID", "profile_id", "prior_call", "new_evidence", "interpretation_state"]
+    }
+  },
+  "P07": {
+    "status": "interface_only",
+    "purpose": ["separate homologous-family alignments and phylogeny", "selective AlphaFold and structural comparison"],
+    "inputs": ["P05/family_calls.tsv", "P04/validation_priorities.tsv", "sequence–locus map", "family-specific sampling rules"],
+    "outputs": {
+      "alignment_manifest.tsv": ["family_id", "Protein_ID", "sequence_sha256", "domain_interval", "qc_state"],
+      "analysis_manifest.tsv": ["family_id", "method", "input_sha256", "output_sha256", "quality_metrics", "claim_scope"]
+    }
+  }
+}

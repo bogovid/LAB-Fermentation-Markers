@@ -1,0 +1,1757 @@
+{
+  "schema_version": 1,
+  "cohort": "config/cohort.tsv",
+  "expected_genomes": 507,
+  "expected_plantarum": 411,
+  "prokka_root": "${INPUT_ROOT}/analysis/prokka_annotations",
+  "original_matrix": "${INPUT_ROOT}/analysis/functional_modules/fermentation/fermentation_gene_matrix.csv",
+  "original_hits": "${INPUT_ROOT}/analysis/functional_modules/fermentation/fermentation_marker_hits.tsv",
+  "pfam": {
+    "path": "${DATABASE_ROOT}/databases/pfam/Pfam-A.hmm",
+    "version": "38.2",
+    "sha256": "4b0da6399b97d2b23329de82190b2e5705bde1dea4cb2d028a52712d5966739e"
+  },
+  "execution_gate_marker": "UM021",
+  "markers": {
+    "UM001": {
+      "definition": {
+        "Marker_ID": "UM001",
+        "Gene_symbol": "glk",
+        "Gene_IDs": "GC001",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Glucokinase",
+        "EC_numbers": "2.7.1.2",
+        "KEGG_KOs": "K00845",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC001",
+          "Module_ID": "FM01",
+          "Gene_symbol": "glk",
+          "Enzyme_name": "Glucokinase",
+          "EC_number": "2.7.1.2",
+          "KEGG_KO": "K00845",
+          "Reaction_role": "Glucose to glucose-6-phosphate",
+          "Interpretation": "Entry into glycolysis",
+          "Notes": "May be replaced by PTS-mediated phosphorylation"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM002": {
+      "definition": {
+        "Marker_ID": "UM002",
+        "Gene_symbol": "pgi",
+        "Gene_IDs": "GC002",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Glucose-6-phosphate isomerase",
+        "EC_numbers": "5.3.1.9",
+        "KEGG_KOs": "K01810",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC002",
+          "Module_ID": "FM01",
+          "Gene_symbol": "pgi",
+          "Enzyme_name": "Glucose-6-phosphate isomerase",
+          "EC_number": "5.3.1.9",
+          "KEGG_KO": "K01810",
+          "Reaction_role": "Glucose-6-phosphate to fructose-6-phosphate",
+          "Interpretation": "Core EMP step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM003": {
+      "definition": {
+        "Marker_ID": "UM003",
+        "Gene_symbol": "pfk",
+        "Gene_IDs": "GC003",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "6-phosphofructokinase",
+        "EC_numbers": "2.7.1.11",
+        "KEGG_KOs": "K00850",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC003",
+          "Module_ID": "FM01",
+          "Gene_symbol": "pfk",
+          "Enzyme_name": "6-phosphofructokinase",
+          "EC_number": "2.7.1.11",
+          "KEGG_KO": "K00850",
+          "Reaction_role": "Fructose-6-phosphate to fructose-1,6-bisphosphate",
+          "Interpretation": "Key committed EMP step",
+          "Notes": "Important discriminator of complete EMP capacity"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM004": {
+      "definition": {
+        "Marker_ID": "UM004",
+        "Gene_symbol": "fba",
+        "Gene_IDs": "GC004",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Fructose-bisphosphate aldolase",
+        "EC_numbers": "4.1.2.13",
+        "KEGG_KOs": "K01623",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC004",
+          "Module_ID": "FM01",
+          "Gene_symbol": "fba",
+          "Enzyme_name": "Fructose-bisphosphate aldolase",
+          "EC_number": "4.1.2.13",
+          "KEGG_KO": "K01623",
+          "Reaction_role": "Fructose-1,6-bisphosphate cleavage",
+          "Interpretation": "Core EMP step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM005": {
+      "definition": {
+        "Marker_ID": "UM005",
+        "Gene_symbol": "tpi",
+        "Gene_IDs": "GC005",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Triosephosphate isomerase",
+        "EC_numbers": "5.3.1.1",
+        "KEGG_KOs": "K01803",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC005",
+          "Module_ID": "FM01",
+          "Gene_symbol": "tpi",
+          "Enzyme_name": "Triosephosphate isomerase",
+          "EC_number": "5.3.1.1",
+          "KEGG_KO": "K01803",
+          "Reaction_role": "DHAP to glyceraldehyde-3-phosphate",
+          "Interpretation": "Core EMP step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM006": {
+      "definition": {
+        "Marker_ID": "UM006",
+        "Gene_symbol": "gap",
+        "Gene_IDs": "GC006",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Glyceraldehyde-3-phosphate dehydrogenase",
+        "EC_numbers": "1.2.1.12",
+        "KEGG_KOs": "K00134",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC006",
+          "Module_ID": "FM01",
+          "Gene_symbol": "gap",
+          "Enzyme_name": "Glyceraldehyde-3-phosphate dehydrogenase",
+          "EC_number": "1.2.1.12",
+          "KEGG_KO": "K00134",
+          "Reaction_role": "Glyceraldehyde-3-phosphate oxidation",
+          "Interpretation": "NADH-generating EMP step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM007": {
+      "definition": {
+        "Marker_ID": "UM007",
+        "Gene_symbol": "pgk",
+        "Gene_IDs": "GC007",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Phosphoglycerate kinase",
+        "EC_numbers": "2.7.2.3",
+        "KEGG_KOs": "K00927",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC007",
+          "Module_ID": "FM01",
+          "Gene_symbol": "pgk",
+          "Enzyme_name": "Phosphoglycerate kinase",
+          "EC_number": "2.7.2.3",
+          "KEGG_KO": "K00927",
+          "Reaction_role": "1,3-bisphosphoglycerate to 3-phosphoglycerate",
+          "Interpretation": "Substrate-level ATP formation",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM008": {
+      "definition": {
+        "Marker_ID": "UM008",
+        "Gene_symbol": "pgm",
+        "Gene_IDs": "GC008",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Phosphoglycerate mutase",
+        "EC_numbers": "5.4.2.11",
+        "KEGG_KOs": "K01834",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC008",
+          "Module_ID": "FM01",
+          "Gene_symbol": "pgm",
+          "Enzyme_name": "Phosphoglycerate mutase",
+          "EC_number": "5.4.2.11",
+          "KEGG_KO": "K01834",
+          "Reaction_role": "3-phosphoglycerate to 2-phosphoglycerate",
+          "Interpretation": "Core EMP step",
+          "Notes": "Gene naming may vary"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM009": {
+      "definition": {
+        "Marker_ID": "UM009",
+        "Gene_symbol": "eno",
+        "Gene_IDs": "GC009",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Enolase",
+        "EC_numbers": "4.2.1.11",
+        "KEGG_KOs": "K01689",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC009",
+          "Module_ID": "FM01",
+          "Gene_symbol": "eno",
+          "Enzyme_name": "Enolase",
+          "EC_number": "4.2.1.11",
+          "KEGG_KO": "K01689",
+          "Reaction_role": "2-phosphoglycerate to phosphoenolpyruvate",
+          "Interpretation": "Core EMP step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM010": {
+      "definition": {
+        "Marker_ID": "UM010",
+        "Gene_symbol": "pyk",
+        "Gene_IDs": "GC010",
+        "Module_IDs": "FM01",
+        "Enzyme_name": "Pyruvate kinase",
+        "EC_numbers": "2.7.1.40",
+        "KEGG_KOs": "K00873",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC010",
+          "Module_ID": "FM01",
+          "Gene_symbol": "pyk",
+          "Enzyme_name": "Pyruvate kinase",
+          "EC_number": "2.7.1.40",
+          "KEGG_KO": "K00873",
+          "Reaction_role": "Phosphoenolpyruvate to pyruvate",
+          "Interpretation": "Terminal EMP ATP-generating step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM011": {
+      "definition": {
+        "Marker_ID": "UM011",
+        "Gene_symbol": "ldh",
+        "Gene_IDs": "GC011;GC032",
+        "Module_IDs": "FM02;FM07",
+        "Enzyme_name": "L-lactate dehydrogenase",
+        "EC_numbers": "1.1.1.27",
+        "KEGG_KOs": "K00016",
+        "N_catalog_entries": "2",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC011",
+          "Module_ID": "FM02",
+          "Gene_symbol": "ldh",
+          "Enzyme_name": "L-lactate dehydrogenase",
+          "EC_number": "1.1.1.27",
+          "KEGG_KO": "K00016",
+          "Reaction_role": "Pyruvate to L-lactate with NADH oxidation",
+          "Interpretation": "Direct lactate-forming reaction",
+          "Notes": "Primary candidate for LAB fermentative phenotype"
+        },
+        {
+          "Gene_ID": "GC032",
+          "Module_ID": "FM07",
+          "Gene_symbol": "ldh",
+          "Enzyme_name": "L-lactate dehydrogenase",
+          "EC_number": "1.1.1.27",
+          "KEGG_KO": "K00016",
+          "Reaction_role": "NADH-consuming reduction of pyruvate to lactate",
+          "Interpretation": "Major fermentative NAD+ regeneration mechanism",
+          "Notes": "Also included in FM02 because it directly forms lactate"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM012": {
+      "definition": {
+        "Marker_ID": "UM012",
+        "Gene_symbol": "ldhD",
+        "Gene_IDs": "GC012;GC033",
+        "Module_IDs": "FM02;FM07",
+        "Enzyme_name": "D-lactate dehydrogenase",
+        "EC_numbers": "1.1.1.28",
+        "KEGG_KOs": "K03778",
+        "N_catalog_entries": "2",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC012",
+          "Module_ID": "FM02",
+          "Gene_symbol": "ldhD",
+          "Enzyme_name": "D-lactate dehydrogenase",
+          "EC_number": "1.1.1.28",
+          "KEGG_KO": "K03778",
+          "Reaction_role": "Pyruvate to D-lactate with NADH oxidation",
+          "Interpretation": "Direct lactate-forming reaction",
+          "Notes": "Gene nomenclature may vary among taxa"
+        },
+        {
+          "Gene_ID": "GC033",
+          "Module_ID": "FM07",
+          "Gene_symbol": "ldhD",
+          "Enzyme_name": "D-lactate dehydrogenase",
+          "EC_number": "1.1.1.28",
+          "KEGG_KO": "K03778",
+          "Reaction_role": "NADH-consuming reduction of pyruvate to D-lactate",
+          "Interpretation": "Fermentative NAD+ regeneration mechanism",
+          "Notes": "Also included in FM02"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM013": {
+      "definition": {
+        "Marker_ID": "UM013",
+        "Gene_symbol": "xfp",
+        "Gene_IDs": "GC013",
+        "Module_IDs": "FM03",
+        "Enzyme_name": "Phosphoketolase",
+        "EC_numbers": "4.1.2.9",
+        "KEGG_KOs": "K01621",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC013",
+          "Module_ID": "FM03",
+          "Gene_symbol": "xfp",
+          "Enzyme_name": "Phosphoketolase",
+          "EC_number": "4.1.2.9",
+          "KEGG_KO": "K01621",
+          "Reaction_role": "Xylulose-5-phosphate to glyceraldehyde-3-phosphate and acetyl-phosphate",
+          "Interpretation": "Key phosphoketolase pathway reaction",
+          "Notes": "Central marker of heterofermentative carbohydrate metabolism"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM014": {
+      "definition": {
+        "Marker_ID": "UM014",
+        "Gene_symbol": "zwf",
+        "Gene_IDs": "GC014",
+        "Module_IDs": "FM03",
+        "Enzyme_name": "Glucose-6-phosphate dehydrogenase",
+        "EC_numbers": "1.1.1.49",
+        "KEGG_KOs": "K00036",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC014",
+          "Module_ID": "FM03",
+          "Gene_symbol": "zwf",
+          "Enzyme_name": "Glucose-6-phosphate dehydrogenase",
+          "EC_number": "1.1.1.49",
+          "KEGG_KO": "K00036",
+          "Reaction_role": "Glucose-6-phosphate oxidation in oxidative pentose phosphate pathway",
+          "Interpretation": "Generates 6-phosphogluconolactone and reducing equivalents",
+          "Notes": "Supports heterofermentative pathway architecture"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM015": {
+      "definition": {
+        "Marker_ID": "UM015",
+        "Gene_symbol": "pgl",
+        "Gene_IDs": "GC015",
+        "Module_IDs": "FM03",
+        "Enzyme_name": "6-phosphogluconolactonase",
+        "EC_numbers": "3.1.1.31",
+        "KEGG_KOs": "K01057",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC015",
+          "Module_ID": "FM03",
+          "Gene_symbol": "pgl",
+          "Enzyme_name": "6-phosphogluconolactonase",
+          "EC_number": "3.1.1.31",
+          "KEGG_KO": "K01057",
+          "Reaction_role": "6-phosphogluconolactone to 6-phosphogluconate",
+          "Interpretation": "Oxidative pentose phosphate pathway step",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM016": {
+      "definition": {
+        "Marker_ID": "UM016",
+        "Gene_symbol": "gnd",
+        "Gene_IDs": "GC016",
+        "Module_IDs": "FM03",
+        "Enzyme_name": "6-phosphogluconate dehydrogenase",
+        "EC_numbers": "1.1.1.44",
+        "KEGG_KOs": "K00033",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC016",
+          "Module_ID": "FM03",
+          "Gene_symbol": "gnd",
+          "Enzyme_name": "6-phosphogluconate dehydrogenase",
+          "EC_number": "1.1.1.44",
+          "KEGG_KO": "K00033",
+          "Reaction_role": "6-phosphogluconate to ribulose-5-phosphate with CO2 release",
+          "Interpretation": "Pentose phosphate pathway step",
+          "Notes": "CO2-generating reaction relevant to heterofermentation"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM017": {
+      "definition": {
+        "Marker_ID": "UM017",
+        "Gene_symbol": "rpe",
+        "Gene_IDs": "GC017",
+        "Module_IDs": "FM03",
+        "Enzyme_name": "Ribulose-phosphate 3-epimerase",
+        "EC_numbers": "5.1.3.1",
+        "KEGG_KOs": "K01783",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC017",
+          "Module_ID": "FM03",
+          "Gene_symbol": "rpe",
+          "Enzyme_name": "Ribulose-phosphate 3-epimerase",
+          "EC_number": "5.1.3.1",
+          "KEGG_KO": "K01783",
+          "Reaction_role": "Ribulose-5-phosphate interconversion",
+          "Interpretation": "Pentose phosphate metabolism",
+          "Notes": ""
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM018": {
+      "definition": {
+        "Marker_ID": "UM018",
+        "Gene_symbol": "rpi",
+        "Gene_IDs": "GC018",
+        "Module_IDs": "FM03",
+        "Enzyme_name": "Ribose-5-phosphate isomerase",
+        "EC_numbers": "5.3.1.6",
+        "KEGG_KOs": "K01807",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC018",
+          "Module_ID": "FM03",
+          "Gene_symbol": "rpi",
+          "Enzyme_name": "Ribose-5-phosphate isomerase",
+          "EC_number": "5.3.1.6",
+          "KEGG_KO": "K01807",
+          "Reaction_role": "Ribose-5-phosphate and ribulose-5-phosphate interconversion",
+          "Interpretation": "Pentose phosphate metabolism",
+          "Notes": "Gene family may include alternative isoenzymes"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM019": {
+      "definition": {
+        "Marker_ID": "UM019",
+        "Gene_symbol": "pta",
+        "Gene_IDs": "GC019",
+        "Module_IDs": "FM04",
+        "Enzyme_name": "Phosphate acetyltransferase",
+        "EC_numbers": "2.3.1.8",
+        "KEGG_KOs": "K00625",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC019",
+          "Module_ID": "FM04",
+          "Gene_symbol": "pta",
+          "Enzyme_name": "Phosphate acetyltransferase",
+          "EC_number": "2.3.1.8",
+          "KEGG_KO": "K00625",
+          "Reaction_role": "Acetyl-CoA to acetyl-phosphate",
+          "Interpretation": "Connects acetyl-CoA metabolism with acetate formation",
+          "Notes": "May participate in several metabolic contexts"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM020": {
+      "definition": {
+        "Marker_ID": "UM020",
+        "Gene_symbol": "ackA",
+        "Gene_IDs": "GC020",
+        "Module_IDs": "FM04",
+        "Enzyme_name": "Acetate kinase",
+        "EC_numbers": "2.7.2.1",
+        "KEGG_KOs": "K00925",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC020",
+          "Module_ID": "FM04",
+          "Gene_symbol": "ackA",
+          "Enzyme_name": "Acetate kinase",
+          "EC_number": "2.7.2.1",
+          "KEGG_KO": "K00925",
+          "Reaction_role": "Acetyl-phosphate to acetate with ATP formation",
+          "Interpretation": "ATP-generating acetate branch",
+          "Notes": "Important for interpreting acetate-producing fermentative output"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM021": {
+      "definition": {
+        "Marker_ID": "UM021",
+        "Gene_symbol": "adhE",
+        "Gene_IDs": "GC021;GC031",
+        "Module_IDs": "FM05;FM07",
+        "Enzyme_name": "Bifunctional acetaldehyde-CoA and alcohol dehydrogenase",
+        "EC_numbers": "1.2.1.10/1.1.1.1",
+        "KEGG_KOs": "K04072",
+        "N_catalog_entries": "2",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC021",
+          "Module_ID": "FM05",
+          "Gene_symbol": "adhE",
+          "Enzyme_name": "Bifunctional acetaldehyde-CoA and alcohol dehydrogenase",
+          "EC_number": "1.2.1.10/1.1.1.1",
+          "KEGG_KO": "K04072",
+          "Reaction_role": "Acetyl-CoA through acetaldehyde toward ethanol",
+          "Interpretation": "Redox-balancing ethanol branch",
+          "Notes": "Bifunctional enzyme common in fermentative metabolism"
+        },
+        {
+          "Gene_ID": "GC031",
+          "Module_ID": "FM07",
+          "Gene_symbol": "adhE",
+          "Enzyme_name": "Bifunctional acetaldehyde-CoA and alcohol dehydrogenase",
+          "EC_number": "1.2.1.10/1.1.1.1",
+          "KEGG_KO": "K04072",
+          "Reaction_role": "NADH-consuming reduction toward ethanol",
+          "Interpretation": "Redox-balancing fermentative branch",
+          "Notes": "Also included in FM05 because it links product formation and redox balance"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": {
+        "fasta": "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_FAMILY_RESOLUTION_v001/ADHE_EXPANDED_REFERENCE_PANEL.faa",
+        "metadata": "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_FAMILY_RESOLUTION_v001/ADHE_EXPANDED_REFERENCE_METADATA.tsv",
+        "package": "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_FAMILY_RESOLUTION_v001"
+      },
+      "architectures": [
+        {
+          "label": "ALDH_then_Fe_ADH",
+          "ordered": [
+            "PF00171",
+            "PF00465",
+            "PF25137"
+          ]
+        }
+      ],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      },
+      "verified_pfam": {
+        "table": "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_SEQUENCE_CLASSIFICATION_v001/ADHE_PFAM_RAW.tsv",
+        "package": "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_SEQUENCE_CLASSIFICATION_v001",
+        "fasta": "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_SEQUENCE_INVENTORY_v001/ADHE_UNIQUE_PROTEINS.faa",
+        "version": "38.2",
+        "options": "--cut_ga",
+        "database_sha256": "4b0da6399b97d2b23329de82190b2e5705bde1dea4cb2d028a52712d5966739e"
+      }
+    },
+    "UM022": {
+      "definition": {
+        "Marker_ID": "UM022",
+        "Gene_symbol": "adh",
+        "Gene_IDs": "GC022",
+        "Module_IDs": "FM05",
+        "Enzyme_name": "Alcohol dehydrogenase",
+        "EC_numbers": "1.1.1.1",
+        "KEGG_KOs": "K00001",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC022",
+          "Module_ID": "FM05",
+          "Gene_symbol": "adh",
+          "Enzyme_name": "Alcohol dehydrogenase",
+          "EC_number": "1.1.1.1",
+          "KEGG_KO": "K00001",
+          "Reaction_role": "Acetaldehyde to ethanol with NADH oxidation",
+          "Interpretation": "Terminal ethanol-forming reaction",
+          "Notes": "Gene names and cofactor specificity can vary"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM023": {
+      "definition": {
+        "Marker_ID": "UM023",
+        "Gene_symbol": "pfl",
+        "Gene_IDs": "GC023",
+        "Module_IDs": "FM06",
+        "Enzyme_name": "Pyruvate formate-lyase",
+        "EC_numbers": "2.3.1.54",
+        "KEGG_KOs": "K00656",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC023",
+          "Module_ID": "FM06",
+          "Gene_symbol": "pfl",
+          "Enzyme_name": "Pyruvate formate-lyase",
+          "EC_number": "2.3.1.54",
+          "KEGG_KO": "K00656",
+          "Reaction_role": "Pyruvate to acetyl-CoA and formate",
+          "Interpretation": "Alternative anaerobic pyruvate fate",
+          "Notes": "Competes with lactate formation for pyruvate"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM024": {
+      "definition": {
+        "Marker_ID": "UM024",
+        "Gene_symbol": "alsS",
+        "Gene_IDs": "GC024",
+        "Module_IDs": "FM06",
+        "Enzyme_name": "Acetolactate synthase",
+        "EC_numbers": "2.2.1.6",
+        "KEGG_KOs": "K01652",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC024",
+          "Module_ID": "FM06",
+          "Gene_symbol": "alsS",
+          "Enzyme_name": "Acetolactate synthase",
+          "EC_number": "2.2.1.6",
+          "KEGG_KO": "K01652",
+          "Reaction_role": "Pyruvate to alpha-acetolactate",
+          "Interpretation": "Entry into acetoin and diacetyl metabolism",
+          "Notes": "Relevant to alternative LAB fermentation products"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM025": {
+      "definition": {
+        "Marker_ID": "UM025",
+        "Gene_symbol": "alsD",
+        "Gene_IDs": "GC025",
+        "Module_IDs": "FM06",
+        "Enzyme_name": "Alpha-acetolactate decarboxylase",
+        "EC_numbers": "4.1.1.5",
+        "KEGG_KOs": "K01575",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC025",
+          "Module_ID": "FM06",
+          "Gene_symbol": "alsD",
+          "Enzyme_name": "Alpha-acetolactate decarboxylase",
+          "EC_number": "4.1.1.5",
+          "KEGG_KO": "K01575",
+          "Reaction_role": "Alpha-acetolactate to acetoin",
+          "Interpretation": "Acetoin-forming branch",
+          "Notes": "Alternative fate of pyruvate-derived carbon"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM026": {
+      "definition": {
+        "Marker_ID": "UM026",
+        "Gene_symbol": "pox",
+        "Gene_IDs": "GC027",
+        "Module_IDs": "FM06",
+        "Enzyme_name": "Pyruvate oxidase",
+        "EC_numbers": "1.2.3.3",
+        "KEGG_KOs": "K00158",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC027",
+          "Module_ID": "FM06",
+          "Gene_symbol": "pox",
+          "Enzyme_name": "Pyruvate oxidase",
+          "EC_number": "1.2.3.3",
+          "KEGG_KO": "K00158",
+          "Reaction_role": "Pyruvate to acetyl-phosphate and CO2",
+          "Interpretation": "Alternative pyruvate oxidation route",
+          "Notes": "Often oxygen-dependent and can feed acetate production"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM027": {
+      "definition": {
+        "Marker_ID": "UM027",
+        "Gene_symbol": "noxE",
+        "Gene_IDs": "GC029",
+        "Module_IDs": "FM07",
+        "Enzyme_name": "NADH oxidase",
+        "EC_numbers": "1.6.3.4",
+        "KEGG_KOs": "K17869",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC029",
+          "Module_ID": "FM07",
+          "Gene_symbol": "noxE",
+          "Enzyme_name": "NADH oxidase",
+          "EC_number": "1.6.3.4",
+          "KEGG_KO": "K00425",
+          "Reaction_role": "NADH oxidation coupled to peroxide or water formation",
+          "Interpretation": "Alternative NAD+ regeneration route",
+          "Notes": "Gene nomenclature varies among LAB"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    },
+    "UM028": {
+      "definition": {
+        "Marker_ID": "UM028",
+        "Gene_symbol": "npr",
+        "Gene_IDs": "GC030",
+        "Module_IDs": "FM07",
+        "Enzyme_name": "NADH peroxidase",
+        "EC_numbers": "1.11.1.1",
+        "KEGG_KOs": "K05910",
+        "N_catalog_entries": "1",
+        "Original_marker_source": "${INPUT_ROOT}/metadata/processed/fermentation_unique_markers.csv",
+        "Original_catalog_source": "${INPUT_ROOT}/metadata/processed/gene_catalog_analysis_ready.csv"
+      },
+      "entries": [
+        {
+          "Gene_ID": "GC030",
+          "Module_ID": "FM07",
+          "Gene_symbol": "npr",
+          "Enzyme_name": "NADH peroxidase",
+          "EC_number": "1.11.1.1",
+          "KEGG_KO": "K03386",
+          "Reaction_role": "Reduction of peroxide using NADH",
+          "Interpretation": "Redox and oxidative-stress balancing",
+          "Notes": "Supports maintenance of NAD+/NADH balance indirectly"
+        }
+      ],
+      "alternative_annotation_names": [],
+      "rule": "gene_OR_EC",
+      "reference_panel": null,
+      "architectures": [],
+      "thresholds": {
+        "report_evalue": 0.001,
+        "grouping_evalue": 1e-05,
+        "group_identity_coverage": [
+          [
+            30,
+            60
+          ],
+          [
+            50,
+            70
+          ],
+          [
+            80,
+            80
+          ],
+          [
+            95,
+            90
+          ]
+        ],
+        "partial_length_fraction": 0.65,
+        "alternative_architecture_min_sequences": 2,
+        "divergent_identity_coverage": [
+          30,
+          60
+        ],
+        "divergent_max_group_sequences": 2
+      }
+    }
+  },
+  "validated_packages": [
+    "${ANALYSIS_ROOT}/LAB_FERMENTATION_MARKERS_AUDIT_v001",
+    "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_SEQUENCE_INVENTORY_v001",
+    "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_SEQUENCE_CLASSIFICATION_v001",
+    "${ANALYSIS_ROOT}/LAB_FM_M01_ADHE_FAMILY_RESOLUTION_v001"
+  ]
+}
